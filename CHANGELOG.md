@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.8.0] — 2026-12-03
+
+Regenerated with sdk-generator 1.19.0 (was 1.14) on `sdk-generator/sdk-runtime` `^1.16.0`; the generator dev dependency is no longer pinned to `~1.14.0` (`^1.19.0`), so `composer regenerate:check` follows the current generator. The 4 anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, scalar rules) instead of carrying the schemas of their branches; the same branches are picked as before. Every collection and map now says what it holds in its PHPDoc (`@extends TypedArray<...>`), so static analysis knows the type of each item. Nothing else changes at run time.
+
 ## [0.7.1] — 2026-12-03
 
 New package name: `sdk-generator/casafari-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/casafari-sdk`. The package declares `replace: dmorenof/casafari-sdk`, and `dmorenof/casafari-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged. The development dependency on the generator is pinned to `~1.14.0`, the version `src/` was generated with, so the check that `src/` matches the contract keeps passing; regenerating with a newer generator is a separate release.
