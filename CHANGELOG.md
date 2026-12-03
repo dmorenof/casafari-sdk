@@ -2,7 +2,7 @@
 
 ## [0.7.1] — 2026-12-03
 
-New package name: `sdk-generator/casafari-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/casafari-sdk`. The package declares `replace: dmorenof/casafari-sdk`, and `dmorenof/casafari-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged.
+New package name: `sdk-generator/casafari-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/casafari-sdk`. The package declares `replace: dmorenof/casafari-sdk`, and `dmorenof/casafari-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged. The development dependency on the generator is pinned to `~1.14.0`, the version `src/` was generated with, so the check that `src/` matches the contract keeps passing; regenerating with a newer generator is a separate release.
 
 ## [0.7.0]
 

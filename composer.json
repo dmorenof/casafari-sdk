@@ -17,7 +17,7 @@
     "dmorenof/casafari-sdk": "self.version"
   },
   "require-dev": {
-    "sdk-generator/sdk-generator": "^1.14.0",
+    "sdk-generator/sdk-generator": "~1.14.0",
     "phpunit/phpunit": "^11.5"
   },
   "keywords": [
