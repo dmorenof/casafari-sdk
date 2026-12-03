@@ -6,16 +6,16 @@ namespace CasafariSDK\DTOs\UserManagement\Access\Request;
 final class HeadersValueDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', \CasafariSDK\Collections\StringCollection::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
     [
-        'kind' => 'string',
+        'json' => [
+            'string',
+        ],
     ],
     [
-        'kind' => 'array',
-        'items' => [
-            'kind' => 'string',
+        'json' => [
+            'array',
         ],
     ],
 ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }
