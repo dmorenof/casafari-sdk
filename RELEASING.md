@@ -1,10 +1,10 @@
 # Releasing Casafari SDK
 
-**Current public baseline:** [v0.1.0](https://github.com/dmorenof/casafari-sdk/releases/tag/v0.1.0)
+**Current public baseline:** [v0.1.0](https://github.com/sdk-generator/casafari-sdk/releases/tag/v0.1.0)
 at commit `121295207bc8b6f3d2a003413dee8a20ba4d81ae`.
 It was tagged and released manually. It must never be retagged or overwritten.
 
-- Package: https://packagist.org/packages/dmorenof/casafari-sdk
+- Package: https://packagist.org/packages/sdk-generator/casafari-sdk
 - Default branch: `master` (protected)
 - PHP: `>=8.4`
 - License: MIT for the SDK's own code, with third-party notices in `NOTICE.md`
@@ -34,12 +34,12 @@ after** a pull request changing the root `VERSION` file merges to `master`.
    **never moved or overwritten**. If a tag exists at a different commit,
    publication is skipped, even on manual reruns.
 6. Verify the new tag and release in GitHub, then verify synchronization
-   at https://packagist.org/packages/dmorenof/casafari-sdk.
+   at https://packagist.org/packages/sdk-generator/casafari-sdk.
    If webhook sync is delayed, use Packagist's Update action.
 7. Smoke-test installation in a clean PHP 8.3+ consumer project:
    
    ```sh
-   composer require dmorenof/casafari-sdk:^0.1
+   composer require sdk-generator/casafari-sdk:^0.1
    ```
 
 The first merge that introduces `VERSION=0.1.0` does **not** recreate
