@@ -1,15 +1,15 @@
 # Casafari SDK
 
-[![PHP SDK CI](https://github.com/dmorenof/casafari-sdk/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/dmorenof/casafari-sdk/actions/workflows/ci.yml)
-[![Composer validation](https://github.com/dmorenof/casafari-sdk/actions/workflows/composer-validation.yml/badge.svg?branch=master)](https://github.com/dmorenof/casafari-sdk/actions/workflows/composer-validation.yml)
-[![Packagist Version](https://img.shields.io/packagist/v/dmorenof/casafari-sdk)](https://packagist.org/packages/dmorenof/casafari-sdk)
+[![PHP SDK CI](https://github.com/sdk-generator/casafari-sdk/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sdk-generator/casafari-sdk/actions/workflows/ci.yml)
+[![Composer validation](https://github.com/sdk-generator/casafari-sdk/actions/workflows/composer-validation.yml/badge.svg?branch=master)](https://github.com/sdk-generator/casafari-sdk/actions/workflows/composer-validation.yml)
+[![Packagist Version](https://img.shields.io/packagist/v/sdk-generator/casafari-sdk)](https://packagist.org/packages/sdk-generator/casafari-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 
 Unofficial PHP SDK for the **Casafari REST API** (properties, comparables, listing alerts, references, valuation,
 market analytics, alert webhooks and feeds).
 The code in `src/` is **generated** from the API's OpenAPI contract (`contract/openapi.json`, published by Casafari at
-<https://docs.api.casafari.com/openapi.json>) by [sdk-generator](https://github.com/dmorenof/sdk-generator) and runs on
-[sdk-runtime](https://github.com/dmorenof/sdk-runtime): typed models, typed collections, validation where a value
+<https://docs.api.casafari.com/openapi.json>) by [sdk-generator](https://github.com/sdk-generator/sdk-generator) and runs on
+[sdk-runtime](https://github.com/sdk-generator/sdk-runtime): typed models, typed collections, validation where a value
 enters a model (when you set a property or when an answer is read), one exception type per kind of failure. Nothing in
 `src/` is edited by hand.
 
@@ -20,7 +20,7 @@ enters a model (when you set a property or when an answer is read), one exceptio
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/casafari-sdk
+composer require sdk-generator/casafari-sdk
 ```
 
 ## Setup and authentication
@@ -56,7 +56,7 @@ $configuration->securityCredentials = new SecurityCredentials(['HTTPBearer' => $
 ```
 
 `Configuration` also takes `httpClient` (any PSR-18 client), `middleware`, `retryPolicy`, `redirectPolicy`; see the
-[runtime documentation](https://github.com/dmorenof/sdk-runtime/tree/main/docs).
+[runtime documentation](https://github.com/sdk-generator/sdk-runtime/tree/main/docs).
 
 ## Calling operations
 

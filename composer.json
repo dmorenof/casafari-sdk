@@ -1,5 +1,5 @@
 {
-  "name": "dmorenof/casafari-sdk",
+  "name": "sdk-generator/casafari-sdk",
   "description": "Unofficial PHP SDK for the Casafari REST API, generated from its OpenAPI contract with sdk-generator.",
   "type": "library",
   "license": "MIT",
@@ -11,10 +11,13 @@
   },
   "require": {
     "php": ">=8.4",
-    "dmorenof/sdk-runtime": "^1.12.0"
+    "sdk-generator/sdk-runtime": "^1.15.0"
+  },
+  "replace": {
+    "dmorenof/casafari-sdk": "self.version"
   },
   "require-dev": {
-    "dmorenof/sdk-generator": "^1.14.0",
+    "sdk-generator/sdk-generator": "~1.14.0",
     "phpunit/phpunit": "^11.5"
   },
   "keywords": [
@@ -25,7 +28,7 @@
     "api-client",
     "real-estate"
   ],
-  "homepage": "https://github.com/dmorenof/casafari-sdk",
+  "homepage": "https://github.com/sdk-generator/casafari-sdk",
   "authors": [
     {
       "name": "David Moreno Falero",
@@ -33,8 +36,8 @@
     }
   ],
   "support": {
-    "issues": "https://github.com/dmorenof/casafari-sdk/issues",
-    "source": "https://github.com/dmorenof/casafari-sdk"
+    "issues": "https://github.com/sdk-generator/casafari-sdk/issues",
+    "source": "https://github.com/sdk-generator/casafari-sdk"
   },
   "autoload-dev": {
     "psr-4": {

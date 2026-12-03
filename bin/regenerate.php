@@ -18,7 +18,7 @@ $contract = (new SpecificationNormalizer(validateFormats: true))->fromJson(
     strict: true,
 );
 $generated = [];
-foreach ((new PhpExecutableEmitter('CasafariSDK', 'dmorenof/casafari-sdk'))->emit($contract) as $path => $content) {
+foreach ((new PhpExecutableEmitter('CasafariSDK', 'sdk-generator/casafari-sdk'))->emit($contract) as $path => $content) {
     if (str_starts_with($path, 'src/')) {
         $generated[$path] = $content;
     }
