@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesResponseV1\ResultsItem\SalePrice
 /**
  * Information about the last change of sale price.
  */
-final class LastChangeDTO extends \Dmorenof\SdkRuntime\DTO
+final class LastChangeDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'change_date',

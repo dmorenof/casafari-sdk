@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi\SetWebhook;
 /**
  * SetWebhookResponseSchema
  */
-final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
+final class ResponseSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'secret',

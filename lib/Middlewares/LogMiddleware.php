@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Middlewares;
 
-use Dmorenof\SdkRuntime\Transport\HttpMiddlewareInterface;
+use SDKGenerator\Runtime\Transport\HttpMiddlewareInterface;
 use Psr\Http\Message\RequestInterface;
 use Psr\Http\Message\ResponseInterface;
 

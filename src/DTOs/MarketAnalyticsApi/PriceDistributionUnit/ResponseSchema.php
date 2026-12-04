@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\PriceDistributionUnit;
 /**
  * PriceDistributionUnitResponseSchema
  */
-final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
+final class ResponseSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'is_mean',

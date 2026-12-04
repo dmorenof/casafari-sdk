@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\PropertyDetailResponseV1\ListingsItem;
 
-final class CompaniesDTO extends \Dmorenof\SdkRuntime\DTO
+final class CompaniesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'casafari_connect_on',

@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\AlertsFeedV1;
 /**
  * Set of clauses to filter alerts.
  */
-final class FilterDTO extends \Dmorenof\SdkRuntime\DTO
+final class FilterDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'operation',

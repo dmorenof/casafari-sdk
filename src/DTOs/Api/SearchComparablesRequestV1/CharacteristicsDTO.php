@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesRequestV1;
 /**
  * Property characteristics.
  */
-final class CharacteristicsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CharacteristicsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Exclude properties that contain any of these characteristics.

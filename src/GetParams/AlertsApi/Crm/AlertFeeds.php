@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\GetParams\AlertsApi\Crm;
 
-final class AlertFeeds extends \Dmorenof\SdkRuntime\DTO
+final class AlertFeeds extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
     'path' => [],

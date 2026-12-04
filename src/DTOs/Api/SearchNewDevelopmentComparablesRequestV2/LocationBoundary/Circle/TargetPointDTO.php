@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesRequestV2\Location
 /**
  * Target point to search around. Can be defined as coordinates, address, cadastral reference of the property or a new development unit (`property_id` and `property_unit_id`). Only one value should be provided.
  */
-final class TargetPointDTO extends \Dmorenof\SdkRuntime\DTO
+final class TargetPointDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'property_id' => [

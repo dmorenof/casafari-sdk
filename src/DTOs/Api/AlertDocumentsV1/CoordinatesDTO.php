@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\AlertDocumentsV1;
 /**
  * Property coordinates.
  */
-final class CoordinatesDTO extends \Dmorenof\SdkRuntime\DTO
+final class CoordinatesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

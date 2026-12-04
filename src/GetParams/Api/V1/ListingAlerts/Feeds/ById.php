@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\GetParams\Api\V1\ListingAlerts\Feeds;
 
-final class ById extends \Dmorenof\SdkRuntime\DTO
+final class ById extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
     'path' => [],

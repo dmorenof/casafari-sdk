@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\LocationsV1;
 
-final class LocationsDTO extends \Dmorenof\SdkRuntime\DTO
+final class LocationsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'administrative_level',

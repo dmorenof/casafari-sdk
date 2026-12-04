@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\MarketMedian;
 /**
  * MarketMedianResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'price_per_sqm_median',

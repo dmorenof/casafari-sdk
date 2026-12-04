@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi\RotateSecret;
 /**
  * RotateSecretRequestSchema
  */
-final class RequestSchema extends \Dmorenof\SdkRuntime\DTO
+final class RequestSchema extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When false (default), the previous secrets keep working for a 24-hour grace window so you can switch the new secret before the old one stops signing; deliveries carry a signature for each active secret meanwhile. When true, the previous secrets are revoked immediately and only the new one signs — use this only when a secret is compromised.

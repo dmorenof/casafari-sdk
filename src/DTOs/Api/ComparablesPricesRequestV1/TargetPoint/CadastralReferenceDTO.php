@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\ComparablesPricesRequestV1\TargetPoint;
 /**
  * Cadastral reference of the property to define the point to search around. <br/>For now available only for Spain.
  */
-final class CadastralReferenceDTO extends \Dmorenof\SdkRuntime\DTO
+final class CadastralReferenceDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'cadastral_reference',

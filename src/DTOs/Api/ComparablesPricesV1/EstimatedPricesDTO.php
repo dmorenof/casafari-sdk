@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\ComparablesPricesV1;
 /**
  * Estimated prices calculated based on the found comparables (for `operation` defined in the request).
  */
-final class EstimatedPricesDTO extends \Dmorenof\SdkRuntime\DTO
+final class EstimatedPricesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'fair_market_price',

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\ZipCodeBoundaryV1;
 
-final class BoundaryDTO extends \Dmorenof\SdkRuntime\DTO
+final class BoundaryDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

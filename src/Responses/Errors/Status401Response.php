@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Errors;
 
-final class Status401Response extends \Dmorenof\SdkRuntime\DTO
+final class Status401Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Description of the error encountered.

@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV2\SaleTimeOnMarket;
 /**
  * Information about the property last activity on the sales market.
  */
-final class OnMarketDTO extends \Dmorenof\SdkRuntime\DTO
+final class OnMarketDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'date_end',

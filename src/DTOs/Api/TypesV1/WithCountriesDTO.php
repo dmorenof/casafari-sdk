@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\TypesV1;
 
-final class WithCountriesDTO extends \Dmorenof\SdkRuntime\DTO
+final class WithCountriesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'countries',

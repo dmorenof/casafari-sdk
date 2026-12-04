@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api;
 
-final class AIBuilderRequestV2 extends \Dmorenof\SdkRuntime\DTO
+final class AIBuilderRequestV2 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'valuation_id',

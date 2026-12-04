@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV2;
 /**
  * Retail-related attributes of the property. Null for non-commercial properties or if the retail data is not available.
  */
-final class RetailDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class RetailDataDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'facade_measurements',

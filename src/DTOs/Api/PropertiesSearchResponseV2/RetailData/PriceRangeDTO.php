@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV2\RetailData;
 /**
  * Price range if the property is available for transfer.
  */
-final class PriceRangeDTO extends \Dmorenof\SdkRuntime\DTO
+final class PriceRangeDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'gte',

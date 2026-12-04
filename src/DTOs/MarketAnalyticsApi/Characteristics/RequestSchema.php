@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\Characteristics;
 /**
  * CharacteristicsRequestSchema
  */
-final class RequestSchema extends \Dmorenof\SdkRuntime\DTO
+final class RequestSchema extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Exclude properties that contain any of these characteristics.

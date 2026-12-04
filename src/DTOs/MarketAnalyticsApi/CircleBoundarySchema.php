@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * CircleBoundarySchema
  */
-final class CircleBoundarySchema extends \Dmorenof\SdkRuntime\DTO
+final class CircleBoundarySchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'distance',

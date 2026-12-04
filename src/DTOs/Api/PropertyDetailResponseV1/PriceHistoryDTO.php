@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\PropertyDetailResponseV1;
 
-final class PriceHistoryDTO extends \Dmorenof\SdkRuntime\DTO
+final class PriceHistoryDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'date_end',

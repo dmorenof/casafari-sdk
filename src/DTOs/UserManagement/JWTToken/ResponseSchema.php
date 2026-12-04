@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\UserManagement\JWTToken;
 /**
  * JWTTokenResponseSchema
  */
-final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
+final class ResponseSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'access_token',

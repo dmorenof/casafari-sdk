@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi\FeedList;
 /**
  * FeedListResponseSchema
  */
-final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
+final class ResponseSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'feeds',
@@ -18,7 +18,7 @@ final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'feeds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feeds = new \CasafariSDK\Collections\AlertsApi\FeedList\ResponseSchema\FeedsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CasafariSDK\DTOs\AlertsApi\FeedSummarySchema::class)) : parent::assignMember($name, $value),
+            'feeds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->feeds = new \CasafariSDK\Collections\AlertsApi\FeedList\ResponseSchema\FeedsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CasafariSDK\DTOs\AlertsApi\FeedSummarySchema::class)) : parent::assignMember($name, $value),
             'next_url' => $value === null || is_string($value) ? $this->next_url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

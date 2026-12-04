@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\SearchComparablesResponseV2;
 
-final class TransactionalDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class TransactionalDataDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'address',

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Errors\Api\V1\ListingAlerts\Feeds\ById\Update;
 
-final class PutStatus404Response extends \Dmorenof\SdkRuntime\DTO
+final class PutStatus404Response extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Not found.

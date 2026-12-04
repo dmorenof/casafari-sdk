@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * LocationBoundarySchema
  */
-final class LocationBoundarySchema extends \Dmorenof\SdkRuntime\DTO
+final class LocationBoundarySchema extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'location_ids' => [
@@ -46,7 +46,7 @@ final class LocationBoundarySchema extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'circle' => $value instanceof \stdClass ? $this->circle = new \CasafariSDK\DTOs\MarketAnalyticsApi\CircleBoundarySchema($value) : parent::assignMember($name, $value),
             'location_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_int($item)) ? $this->location_ids = new \CasafariSDK\Collections\Api\AlertsFeedV1\Filter\LocationIdsCollection($value) : parent::assignMember($name, $value),
-            'polygon' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->polygon = new \CasafariSDK\Collections\MarketAnalyticsApi\LocationBoundarySchema\PolygonCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CasafariSDK\DTOs\MarketAnalyticsApi\GeoPoint::class)) : parent::assignMember($name, $value),
+            'polygon' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->polygon = new \CasafariSDK\Collections\MarketAnalyticsApi\LocationBoundarySchema\PolygonCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CasafariSDK\DTOs\MarketAnalyticsApi\GeoPoint::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

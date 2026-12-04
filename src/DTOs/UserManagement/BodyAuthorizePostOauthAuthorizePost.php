@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\UserManagement;
 /**
  * Body_authorize_post_oauth_authorize_post
  */
-final class BodyAuthorizePostOauthAuthorizePost extends \Dmorenof\SdkRuntime\DTO
+final class BodyAuthorizePostOauthAuthorizePost extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'email',

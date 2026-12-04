@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV2\RetailData;
 /**
  * Facade measurements of the commercial property (height, length, surface in meters).
  */
-final class FacadeMeasurementsDTO extends \Dmorenof\SdkRuntime\DTO
+final class FacadeMeasurementsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'height',

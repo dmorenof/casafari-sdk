@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\GetParams\Api\V1\ListingAlerts;
 
-final class Feeds extends \Dmorenof\SdkRuntime\DTO
+final class Feeds extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
     'path' => [],

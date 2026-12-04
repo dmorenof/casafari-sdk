@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api;
 
-final class GetLocationsV1 extends \Dmorenof\SdkRuntime\DTO
+final class GetLocationsV1 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'coordinates' => [

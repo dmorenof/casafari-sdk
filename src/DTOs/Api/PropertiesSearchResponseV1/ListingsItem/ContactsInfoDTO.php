@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV1\ListingsItem;
 /**
  * Information about listing contacts.
  */
-final class ContactsInfoDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContactsInfoDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'email',

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\CreateSmartLinkRequestV1;
 
-final class CompanyDTO extends \Dmorenof\SdkRuntime\DTO
+final class CompanyDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'name',

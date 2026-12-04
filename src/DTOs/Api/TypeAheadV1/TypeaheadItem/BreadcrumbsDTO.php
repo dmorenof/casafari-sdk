@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\TypeAheadV1\TypeaheadItem;
 
-final class BreadcrumbsDTO extends \Dmorenof\SdkRuntime\DTO
+final class BreadcrumbsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'location_id',

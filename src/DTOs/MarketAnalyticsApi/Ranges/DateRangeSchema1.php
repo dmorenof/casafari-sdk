@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\Ranges;
 /**
  * DateRangeSchema
  */
-final class DateRangeSchema1 extends \Dmorenof\SdkRuntime\DTO
+final class DateRangeSchema1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'min',

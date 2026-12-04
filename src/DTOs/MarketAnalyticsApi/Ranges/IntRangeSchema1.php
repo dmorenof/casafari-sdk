@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\Ranges;
 /**
  * IntRangeSchema
  */
-final class IntRangeSchema1 extends \Dmorenof\SdkRuntime\DTO
+final class IntRangeSchema1 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'max' => [

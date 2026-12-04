@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * PropertiesDistributionUnit
  */
-final class PropertiesDistributionUnit extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesDistributionUnit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'coordinates',

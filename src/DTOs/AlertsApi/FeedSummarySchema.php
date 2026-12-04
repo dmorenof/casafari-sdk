@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi;
 /**
  * FeedSummarySchema
  */
-final class FeedSummarySchema extends \Dmorenof\SdkRuntime\DTO
+final class FeedSummarySchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'created_at',

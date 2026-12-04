@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * PriceStatistics
  */
-final class PriceStatistics extends \Dmorenof\SdkRuntime\DTO
+final class PriceStatistics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'average_price',
