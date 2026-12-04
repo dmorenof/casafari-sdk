@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi\Ranges;
 /**
  * IntRangeSchema
  */
-final class IntRangeSchema2 extends \Dmorenof\SdkRuntime\DTO
+final class IntRangeSchema2 extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'max' => [

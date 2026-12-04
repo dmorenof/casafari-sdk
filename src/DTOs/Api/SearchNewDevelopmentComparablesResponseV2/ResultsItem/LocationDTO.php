@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesResponseV2\Results
 /**
  * Information about property location.
  */
-final class LocationDTO extends \Dmorenof\SdkRuntime\DTO
+final class LocationDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'administrative_level',

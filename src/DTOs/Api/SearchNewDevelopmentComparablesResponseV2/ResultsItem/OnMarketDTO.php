@@ -6,6 +6,6 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesResponseV2\Results
 /**
  * Information about the property last activity on the rental market.
  */
-final class OnMarketDTO extends \Dmorenof\SdkRuntime\DTO
+final class OnMarketDTO extends \SDKGenerator\Runtime\DTO
 {
 }

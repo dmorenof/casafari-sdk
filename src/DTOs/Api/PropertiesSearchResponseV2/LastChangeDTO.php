@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchResponseV2;
 /**
  * Information about the last change of rent price.
  */
-final class LastChangeDTO extends \Dmorenof\SdkRuntime\DTO
+final class LastChangeDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'change_date',

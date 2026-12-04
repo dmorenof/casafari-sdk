@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * StatisticsByMonths
  */
-final class StatisticsByMonths extends \Dmorenof\SdkRuntime\DTO
+final class StatisticsByMonths extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'for_the_last_12_month',

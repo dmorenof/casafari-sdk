@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi;
 /**
  * CrmFeedSchema
  */
-final class CrmFeedSchema extends \Dmorenof\SdkRuntime\DTO
+final class CrmFeedSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'feed_id',

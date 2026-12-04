@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchRequestV2;
 /**
  * Custom location to search within. Can be defined as a polygon of geo-points or a circle with a given target point and a distance. Only one value should be provided.
  */
-final class LocationBoundaryDTO extends \Dmorenof\SdkRuntime\DTO
+final class LocationBoundaryDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'polygon' => [

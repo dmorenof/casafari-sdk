@@ -6,6 +6,6 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesResponseV2\ResultsItem\SaleTimeO
 /**
  * Information about the property last activity on the sales market.
  */
-final class OnMarketDTO extends \Dmorenof\SdkRuntime\DTO
+final class OnMarketDTO extends \SDKGenerator\Runtime\DTO
 {
 }

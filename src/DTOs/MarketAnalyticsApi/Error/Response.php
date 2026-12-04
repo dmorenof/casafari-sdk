@@ -8,7 +8,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\Error;
  *
  * Represent error response schema.
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'message',

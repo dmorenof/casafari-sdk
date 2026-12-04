@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\UserManagement\Access;
 /**
  * AccessRequest
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'endpoint_name',

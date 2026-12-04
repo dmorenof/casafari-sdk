@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.9.0] — 2026-12-04
+
+**Breaking: the runtime namespace is now `SDKGenerator\Runtime`** (it was `Dmorenof\SdkRuntime`). Requires `sdk-generator/sdk-runtime` `^2.0.0`. The SDK's own namespace (`CasafariSDK\`) and its classes are unchanged, so code that only uses them keeps working. Code that names runtime classes directly (for example `ApiException`, `Security\SecurityCredentials` or `Transport\RetryPolicy`) changes `Dmorenof\SdkRuntime\` to `SDKGenerator\Runtime\`. No behavior change. Checked: sdk-generator 2.0.0 generates exactly this `src/` from `contract/`.
+
 ## [0.8.0] — 2026-12-03
 
 Regenerated with sdk-generator 1.19.0 (was 1.14) on `sdk-generator/sdk-runtime` `^1.16.0`; the generator dev dependency is no longer pinned to `~1.14.0` (`^1.19.0`), so `composer regenerate:check` follows the current generator. The 4 anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, scalar rules) instead of carrying the schemas of their branches; the same branches are picked as before. Every collection and map now says what it holds in its PHPDoc (`@extends TypedArray<...>`), so static analysis knows the type of each item. Nothing else changes at run time.

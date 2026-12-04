@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\TimeSeriesUnit;
 /**
  * TimeSeriesUnitResponseSchema
  */
-final class ResponseSchema extends \Dmorenof\SdkRuntime\DTO
+final class ResponseSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'date_start',

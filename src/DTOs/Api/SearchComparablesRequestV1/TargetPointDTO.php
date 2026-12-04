@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesRequestV1;
 /**
  * Target point to search around. Can be defined as coordinates, address or cadastral reference of the property. Only one value should be provided.<br/><strong>This field is deprecated and will be removed in the next major update.</strong><br/><strong>Please, use `location_boundary.circle` field instead.</strong>
  */
-final class TargetPointDTO extends \Dmorenof\SdkRuntime\DTO
+final class TargetPointDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Address of the property to define the point to search around.

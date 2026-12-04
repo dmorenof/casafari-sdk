@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\GetParams\Api\V1\References;
 
-final class Agents extends \Dmorenof\SdkRuntime\DTO
+final class Agents extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'name',

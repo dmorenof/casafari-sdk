@@ -11,7 +11,7 @@ namespace CasafariSDK\DTOs\UserManagement\ClientRegistration;
  * Semantic validation (allowed grant types, redirect-uri safety) lives in the registration service so it can
  * return RFC 7591 error codes; this model only captures the metadata fields and their structural defaults.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'client_name' => [

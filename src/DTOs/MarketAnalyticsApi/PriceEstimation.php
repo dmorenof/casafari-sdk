@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * PriceEstimation
  */
-final class PriceEstimation extends \Dmorenof\SdkRuntime\DTO
+final class PriceEstimation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'fast_market_price',

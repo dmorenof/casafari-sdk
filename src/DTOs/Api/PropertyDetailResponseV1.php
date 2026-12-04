@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api;
 
-final class PropertyDetailResponseV1 extends \Dmorenof\SdkRuntime\DTO
+final class PropertyDetailResponseV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'address',

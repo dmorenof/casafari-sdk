@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api;
 
-final class PropertiesSearchRequestV1 extends \Dmorenof\SdkRuntime\DTO
+final class PropertiesSearchRequestV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'search_operations',

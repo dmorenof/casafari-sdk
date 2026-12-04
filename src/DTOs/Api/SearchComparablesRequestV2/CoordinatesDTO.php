@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesRequestV2;
 /**
  * Target point coordinates to search around. <br/><strong>This field is deprecated and will be removed in the next major update.</strong><br/><strong>Please, use `target_point.coordinates` field instead.</strong>
  */
-final class CoordinatesDTO extends \Dmorenof\SdkRuntime\DTO
+final class CoordinatesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

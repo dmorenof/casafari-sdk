@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\ComparablesPricesRequestV1\LocationBoundary;
 
-final class PolygonDTO extends \Dmorenof\SdkRuntime\DTO
+final class PolygonDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

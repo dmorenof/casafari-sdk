@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\AIBuilderRequestV2;
 /**
  * Agent data to display in the Builder.
  */
-final class AgentDTO extends \Dmorenof\SdkRuntime\DTO
+final class AgentDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'first_name',

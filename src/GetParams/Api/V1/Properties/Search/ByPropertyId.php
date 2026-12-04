@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\GetParams\Api\V1\Properties\Search;
 
-final class ByPropertyId extends \Dmorenof\SdkRuntime\DTO
+final class ByPropertyId extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
     'path' => [],

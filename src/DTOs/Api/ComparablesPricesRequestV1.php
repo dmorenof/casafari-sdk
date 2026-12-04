@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api;
 
-final class ComparablesPricesRequestV1 extends \Dmorenof\SdkRuntime\DTO
+final class ComparablesPricesRequestV1 extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'comparables_count',

@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\UserManagement;
 /**
  * Body_introspect_oauth_introspect_post
  */
-final class BodyIntrospectOauthIntrospectPost extends \Dmorenof\SdkRuntime\DTO
+final class BodyIntrospectOauthIntrospectPost extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'client_id',

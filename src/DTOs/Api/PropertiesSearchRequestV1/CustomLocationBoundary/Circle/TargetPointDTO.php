@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchRequestV1\CustomLocationBoundary\
 /**
  * Target point to search around. Can be defined as coordinates, address or cadastral reference of the property. Only one value should be provided.
  */
-final class TargetPointDTO extends \Dmorenof\SdkRuntime\DTO
+final class TargetPointDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Address of the property to define the point to search around.

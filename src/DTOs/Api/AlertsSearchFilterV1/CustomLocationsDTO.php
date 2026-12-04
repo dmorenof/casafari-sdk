@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\AlertsSearchFilterV1;
 
-final class CustomLocationsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CustomLocationsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

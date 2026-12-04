@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\TypeAheadV1;
 
-final class TypeaheadDTO extends \Dmorenof\SdkRuntime\DTO
+final class TypeaheadDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'administrative_level',

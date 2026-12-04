@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\PropertiesSearchRequestV1;
 /**
  * Property characteristics.<br/><strong>The field was changed from Array of strings to object.</strong><br/><strong>Backwards compatibility is still supported.</strong>
  */
-final class CharacteristicsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CharacteristicsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Exclude properties that contain any of these characteristics.

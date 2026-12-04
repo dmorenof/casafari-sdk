@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\HeatMap;
 /**
  * HeatMapRequestSchema
  */
-final class RequestSchema extends \Dmorenof\SdkRuntime\DTO
+final class RequestSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'business_type',

@@ -9,7 +9,7 @@ namespace CasafariSDK\DTOs\UserManagement\ClientRegistration;
  * RFC 7591 §3.2.1 client information response. `client_secret`/`client_secret_expires_at` appear only for
  * confidential clients; public clients omit them (serialized with exclude_none by the route).
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'client_id',

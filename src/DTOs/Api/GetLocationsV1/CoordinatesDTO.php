@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\GetLocationsV1;
 
-final class CoordinatesDTO extends \Dmorenof\SdkRuntime\DTO
+final class CoordinatesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

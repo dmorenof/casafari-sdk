@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi;
 /**
  * GeoPoint
  */
-final class GeoPoint extends \Dmorenof\SdkRuntime\DTO
+final class GeoPoint extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'latitude',

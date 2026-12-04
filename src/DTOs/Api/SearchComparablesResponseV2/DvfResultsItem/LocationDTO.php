@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesResponseV2\DvfResultsItem;
 /**
  * Information about DVF property location.
  */
-final class LocationDTO extends \Dmorenof\SdkRuntime\DTO
+final class LocationDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'administrative_level',

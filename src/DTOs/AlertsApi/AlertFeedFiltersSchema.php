@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi;
 /**
  * AlertFeedFiltersSchema
  */
-final class AlertFeedFiltersSchema extends \Dmorenof\SdkRuntime\DTO
+final class AlertFeedFiltersSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'business_type',

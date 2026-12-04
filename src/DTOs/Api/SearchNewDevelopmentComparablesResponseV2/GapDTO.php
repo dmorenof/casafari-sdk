@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesResponseV2;
 /**
  * New development vs resale asking price per square meter gap, `null` unless `include_gap` is `true`. It is an observation only and is not applied to `estimated_prices`.
  */
-final class GapDTO extends \Dmorenof\SdkRuntime\DTO
+final class GapDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'difference_per_sqm',

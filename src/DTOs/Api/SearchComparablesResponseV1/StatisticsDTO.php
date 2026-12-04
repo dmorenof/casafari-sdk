@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchComparablesResponseV1;
 /**
  * Statistics information for the found comparables (for `operation` defined in the request).
  */
-final class StatisticsDTO extends \Dmorenof\SdkRuntime\DTO
+final class StatisticsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'average_listings_per_property',

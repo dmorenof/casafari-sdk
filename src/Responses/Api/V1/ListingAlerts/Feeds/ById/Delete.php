@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Api\V1\ListingAlerts\Feeds\ById;
 
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Boolean indicating whether the delete action was successful.

@@ -34,7 +34,7 @@ the token, keeps it for its 30 minutes and renews it:
 ```php
 use CasafariSDK\Client;
 use CasafariSDK\Configuration;
-use Dmorenof\SdkRuntime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
+use SDKGenerator\Runtime\Security\{OAuth2Client, OAuth2ClientCredentials, OAuth2Endpoints, OAuth2Options, SecurityCredentials};
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials([
@@ -89,8 +89,8 @@ throws; test with `isset()`.
 
 | Exception | When |
 | --- | --- |
-| `Dmorenof\SdkRuntime\ApiException` | The API answered with a failing status. `$e->getCode()` is the status, `$e->response->body` the raw body. |
-| `Dmorenof\SdkRuntime\InvalidResponseException` | A success answer that does not fit the contract. `$e->response` keeps the raw answer. |
+| `SDKGenerator\Runtime\ApiException` | The API answered with a failing status. `$e->getCode()` is the status, `$e->response->body` the raw body. |
+| `SDKGenerator\Runtime\InvalidResponseException` | A success answer that does not fit the contract. `$e->response` keeps the raw answer. |
 | `UnexpectedValueException` / `TypeError` | What you build does not fit the contract (a value outside a range or an enum, a wrong type); nothing is sent. |
 
 A value is checked where it enters a model: a body or an answer is checked when you set a property or when it is read

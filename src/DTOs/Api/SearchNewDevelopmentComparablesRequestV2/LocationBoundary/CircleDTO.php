@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesRequestV2\Location
 /**
  * Circle boundary to search within.
  */
-final class CircleDTO extends \Dmorenof\SdkRuntime\DTO
+final class CircleDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'target_point',

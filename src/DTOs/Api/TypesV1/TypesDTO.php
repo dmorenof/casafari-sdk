@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\DTOs\Api\TypesV1;
 
-final class TypesDTO extends \Dmorenof\SdkRuntime\DTO
+final class TypesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'group',

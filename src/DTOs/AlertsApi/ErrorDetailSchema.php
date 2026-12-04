@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\AlertsApi;
 /**
  * ErrorDetailSchema
  */
-final class ErrorDetailSchema extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDetailSchema extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'detail',

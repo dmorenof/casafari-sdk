@@ -6,6 +6,6 @@ namespace CasafariSDK\DTOs\MarketAnalyticsApi\ValidationError;
 /**
  * Context
  */
-final class CtxDTO extends \Dmorenof\SdkRuntime\DTO
+final class CtxDTO extends \SDKGenerator\Runtime\DTO
 {
 }

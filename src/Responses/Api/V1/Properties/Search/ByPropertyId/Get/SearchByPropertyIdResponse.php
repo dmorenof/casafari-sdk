@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Api\V1\Properties\Search\ByPropertyId\Get;
 
-final class SearchByPropertyIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class SearchByPropertyIdResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'next' => [

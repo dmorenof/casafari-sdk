@@ -6,7 +6,7 @@ namespace CasafariSDK\DTOs\Api\SearchNewDevelopmentComparablesResponseV2\Results
 /**
  * Property features, as returned by the [GET /api/v1/references/features](/#operation/api__get__v1__references__features) endpoint.
  */
-final class FeaturesDTO extends \Dmorenof\SdkRuntime\DTO
+final class FeaturesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
     'characteristics',

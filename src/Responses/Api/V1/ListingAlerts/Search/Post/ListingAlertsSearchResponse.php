@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Api\V1\ListingAlerts\Search\Post;
 
-final class ListingAlertsSearchResponse extends \Dmorenof\SdkRuntime\DTO
+final class ListingAlertsSearchResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'next' => [

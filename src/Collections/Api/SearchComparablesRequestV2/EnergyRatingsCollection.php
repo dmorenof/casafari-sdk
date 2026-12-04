@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Collections\Api\SearchComparablesRequestV2;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\CasafariSDK\Enums\Api\SearchComparablesRequestV2\EnergyRatingsEnum> */
-final class EnergyRatingsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\CasafariSDK\Enums\Api\SearchComparablesRequestV2\EnergyRatingsEnum> */
+final class EnergyRatingsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \CasafariSDK\Enums\Api\SearchComparablesRequestV2\EnergyRatingsEnum::class;
 }

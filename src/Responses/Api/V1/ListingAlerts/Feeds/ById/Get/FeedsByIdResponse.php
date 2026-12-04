@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace CasafariSDK\Responses\Api\V1\ListingAlerts\Feeds\ById\Get;
 
-final class FeedsByIdResponse extends \Dmorenof\SdkRuntime\DTO
+final class FeedsByIdResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
     'next' => [
